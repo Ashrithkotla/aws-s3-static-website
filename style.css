@@ -1,0 +1,21 @@
+body{
+font-family: Arial;
+background: #0f172a;
+color:white;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#2563eb;
+padding:40px;
+}
+
+section{
+padding:30px;
+}
+
+footer{
+background:black;
+padding:20px;
+}
